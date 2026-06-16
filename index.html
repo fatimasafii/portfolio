@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatima Safi | Cyber Security Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Canvas for Cyber Matrix Effect -->
+    <canvas id="cyber-canvas"></canvas>
+
+    <!-- Scanline Overlay Effect -->
+    <div class="scanlines"></div>
+
+    <!-- Header Section -->
+    <header>
+        <div class="header-tag animate-flicker">[ ACCESS: GRANTED ]</div>
+        <h1 class="glitch-text" data-text="Fatima Safi">Fatima Safi</h1>
+        
+        <!-- Typewriter Effect Container -->
+        <div class="typewriter-container">
+            <span class="static-text">I am a </span>
+            <span id="typewriter" class="dynamic-text"></span>
+            <span class="cursor">|</span>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Me Section -->
+        <section id="about" class="reveal-section">
+            <div class="section-header">
+                <h2><span class="accent-char">//</span> 01. About Me</h2>
+            </div>
+            <p>Hello! I am Fatima Safi, a second-year Cybersecurity Technologies Engineering student at T.U.C based in Iraq. I am passionate about protecting digital environments, building seamless mobile applications, and creating compelling visual identities. From tackling Capture The Flag (CTF) challenges to designing brand assets, I thrive at the intersection of security, technology, and art.</p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="reveal-section">
+            <div class="section-header">
+                <h2><span class="accent-char">//</span> 02. Core Terminal</h2>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skills-category-card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Cybersecurity</h3>
+                    <ul>
+                        <li>Security Operations Center (SOC) Analysis</li>
+                        <li>Ethical Hacking & Penetration Testing <span class="badge">CAPT</span></li>
+                        <li class="cert-line">
+                            <img src="https://logo.clearbit.com/offsec.com" alt="OffSec" class="vendor-logo" onerror="this.style.display='none'"> 
+                            Offensive Security 
+                            <span class="badge">PEN-100</span> <span class="badge">WEB-100</span>
+                        </li>
+                        <li class="cert-line">
+                            <img src="https://logo.clearbit.com/hackviser.com" alt="Hackviser" class="vendor-logo" onerror="this.style.display='none'">
+                            CTF & Cyber Labs 
+                            <span class="badge">Hackviser</span>
+                        </li>
+                        <li>Open Source Intelligence (OSINT) & CTF Competitions</li>
+                    </ul>
+                </div>
+
+                <div class="skills-category-card">
+                    <div class="card-icon">💻</div>
+                    <h3>Development</h3>
+                    <ul>
+                        <li>Mobile Dev: Flutter, Dart, Kotlin</li>
+                        <li>Languages: C++</li>
+                    </ul>
+                </div>
+
+                <div class="skills-category-card">
+                    <div class="card-icon">🎨</div>
+                    <h3>Graphic Design</h3>
+                    <ul>
+                        <li>Adobe Photoshop & Canva</li>
+                        <li>Brand Identity & Visual Design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="reveal-section">
+            <div class="section-header">
+                <h2><span class="accent-char">//</span> 03. Mission Logs</h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-badge">COMPETITION</div>
+                    <div class="timeline-content">
+                        <h3>National Cybersecurity Competition</h3>
+                        <span class="timeline-date">Ministry of Interior</span>
+                        <p>Achieved a top-ranking position in the national-level competition, solving advanced defensive and offensive security challenges.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-badge">LIVE PROJECT</div>
+                    <div class="timeline-content">
+                        <h3>Digital Branding & Advertising</h3>
+                        <span class="timeline-date">Maysan Province</span>
+                        <p>Designed comprehensive visual identities and successfully launched targeted digital advertising campaigns for commercial clients.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-badge">TRAINING</div>
+                    <div class="timeline-content">
+                        <h3>Solo CTF Training Camp</h3>
+                        <span class="timeline-date">Continuous Labs</span>
+                        <p>Sharpening adversarial tactics and network monitoring skills daily on TryHackMe, HackTheBox, and Hackviser.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <h2 class="glitch-text" data-text="Connect With Me">Connect With Me</h2>
+        <p class="footer-hint">Initializing secure communication channel...</p>
+        <div class="contact-box">
+            <a href="mailto:your.email@example.com" class="email-btn">Secure Email: your.email@example.com</a>
+        </div>
+        <p class="copyright">&copy; 2026 Fatima Safi. All nodes secured.</p>
+    </footer>
+
+    <!-- JavaScript Link -->
+    <script src="script.js"></script>
+</body>
+</html>
